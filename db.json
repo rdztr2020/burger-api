@@ -6,6 +6,7 @@
       "restaurant": "Honest Burgers",
       "web": "www.honestburgers.co.uk",
       "description": "A mouth-watering honest beef burger",
+      "image":"https://example.com/example.png",
       "ingredients": [
         "beef",
         "american cheese",
